@@ -1,0 +1,14 @@
+[
+  {
+    "id": "56a26662-5289-4608-afbc-328849e43ca7",
+    "userId": "021b2146-2b07-4411-b824-f0013d5b1456",
+    "type": "gold_purchase",
+    "goldAmount": 3000,
+    "usdAmount": 25,
+    "cryptoType": "USDC",
+    "exchangeRate": 120,
+    "status": "completed",
+    "createdAt": "2025-09-02T09:43:32.414Z",
+    "description": "Purchased 3,000 gold for $25 via USDC"
+  }
+]

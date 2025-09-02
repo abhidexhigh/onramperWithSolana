@@ -1,0 +1,110 @@
+[
+  {
+    "id": "item_001",
+    "name": "Legendary Dragon Sword",
+    "description": "A mythical sword forged from dragon scales, dealing massive fire damage to enemies.",
+    "image": "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400",
+    "category": "weapons",
+    "rarity": "legendary",
+    "price": 2500,
+    "sellerId": "system",
+    "sellerName": "Game Store",
+    "stats": {
+      "damage": 150,
+      "durability": 100,
+      "special": "Fire Damage +50"
+    },
+    "featured": true,
+    "createdAt": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "item_002",
+    "name": "Mystic Shield of Protection",
+    "description": "An enchanted shield that provides magical protection against all forms of damage.",
+    "image": "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400",
+    "category": "armor",
+    "rarity": "epic",
+    "price": 1800,
+    "sellerId": "system",
+    "sellerName": "Game Store",
+    "stats": {
+      "defense": 120,
+      "durability": 95,
+      "special": "Magic Resistance +30%"
+    },
+    "featured": true,
+    "createdAt": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "item_003",
+    "name": "Crystal of Power",
+    "description": "A rare crystal that enhances magical abilities and mana regeneration.",
+    "image": "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400",
+    "category": "gems",
+    "rarity": "rare",
+    "price": 950,
+    "sellerId": "system",
+    "sellerName": "Game Store",
+    "stats": {
+      "mana": 200,
+      "regeneration": "+15/sec",
+      "special": "Spell Power +25%"
+    },
+    "featured": true,
+    "createdAt": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "item_004",
+    "name": "Health Potion (Greater)",
+    "description": "A powerful healing potion that instantly restores 500 HP.",
+    "image": "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400",
+    "category": "consumables",
+    "rarity": "common",
+    "price": 50,
+    "sellerId": "system",
+    "sellerName": "Game Store",
+    "stats": {
+      "healing": 500,
+      "duration": "Instant",
+      "special": "Removes poison"
+    },
+    "featured": false,
+    "createdAt": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "item_005",
+    "name": "Shadow Cloak",
+    "description": "A mystical cloak that grants stealth abilities and increases agility.",
+    "image": "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400",
+    "category": "armor",
+    "rarity": "epic",
+    "price": 2200,
+    "sellerId": "system",
+    "sellerName": "Game Store",
+    "stats": {
+      "agility": 80,
+      "stealth": "+50%",
+      "special": "Invisibility for 10s"
+    },
+    "featured": true,
+    "createdAt": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "item_006",
+    "name": "Phoenix Feather",
+    "description": "A rare feather from the legendary Phoenix, grants resurrection ability.",
+    "image": "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400",
+    "category": "consumables",
+    "rarity": "legendary",
+    "price": 5000,
+    "sellerId": "system",
+    "sellerName": "Game Store",
+    "stats": {
+      "resurrection": "Full HP/MP",
+      "uses": 1,
+      "special": "Immunity for 30s"
+    },
+    "featured": true,
+    "createdAt": "2024-01-01T00:00:00Z"
+  }
+]
